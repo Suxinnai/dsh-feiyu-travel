@@ -4,10 +4,10 @@
 
 ## 安装面板
 
-面板使用 Node.js 22+ 和 DSH Web profile。下载 [GitHub Release](https://github.com/Suxinnai/dsh-feiyu-travel/releases/latest) 的 `dsh-feiyu-travel-0.2.2.tgz`，通过 DSH 插件设置安装，或运行：
+面板使用 Node.js 22+ 和 DSH Web profile。登录 GitHub，从 [GitHub Release](https://github.com/Suxinnai/dsh-feiyu-travel/releases/latest) 下载 `dsh-feiyu-travel-0.2.2.tgz`，再通过 DSH 插件设置或命令行安装下载的文件。
 
 ```sh
-dsh plugin --profile web add https://github.com/Suxinnai/dsh-feiyu-travel/releases/download/v0.2.2/dsh-feiyu-travel-0.2.2.tgz
+dsh plugin --profile web add /path/to/dsh-feiyu-travel-0.2.2.tgz
 ```
 
 重新加载 DSH Web，打开「设置 → 云旅行」。如果已安装带旅行面板的 `dsh-feiyu-cloud`，请只启用一个面板，两者使用相同的状态接口。数据目录由 DSH 的 `DSH_HOME` 指定，默认是当前账号的 `~/.dsh`。尚未写入旅程时，面板显示「尚未出发」。
@@ -23,7 +23,7 @@ dsh plugin --profile web add https://github.com/Suxinnai/dsh-feiyu-travel/releas
 
 面板和旅行技能可以独立运行。若已接入兼容的 DSH QQ 桥和每日漫画推送，可用 [QQ 投递脚本](tools/send.py) 发送返程图文。它要求已授权的主人私聊和与每日漫画配置一致的四个群。
 
-在独立的投递状态目录创建 `recipients.json`，对照下面的结构填写自己授权的收件人：
+在独立的投递状态目录创建 `recipients.json`，按下列格式填写自己授权的收件人。
 
 ```json
 {

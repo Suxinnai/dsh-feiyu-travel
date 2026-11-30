@@ -4,11 +4,13 @@
 
 ## 安装面板
 
-面板使用 Node.js 22+ 和 DSH Web profile。登录 GitHub，从 [GitHub Release](https://github.com/Suxinnai/dsh-feiyu-travel/releases/latest) 下载 `dsh-feiyu-travel-0.2.2.tgz`，再通过 DSH 插件设置或命令行安装下载的文件。
+面板使用 Node.js 22+ 和 DSH Web profile。可以直接用 GitHub Release 链接安装。
 
 ```sh
-dsh plugin --profile web add /path/to/dsh-feiyu-travel-0.2.2.tgz
+dsh plugin --profile web add https://github.com/Suxinnai/dsh-feiyu-travel/releases/download/v0.2.2/dsh-feiyu-travel-0.2.2.tgz
 ```
+
+也可以从 [GitHub Release](https://github.com/Suxinnai/dsh-feiyu-travel/releases/latest) 下载 `.tgz` 文件，再把文件路径交给同一个命令。
 
 重新加载 DSH Web，打开「设置 → 云旅行」。如果已安装带旅行面板的 `dsh-feiyu-cloud`，请只启用一个面板，两者使用相同的状态接口。数据目录由 DSH 的 `DSH_HOME` 指定，默认是当前账号的 `~/.dsh`。尚未写入旅程时，面板显示「尚未出发」。
 

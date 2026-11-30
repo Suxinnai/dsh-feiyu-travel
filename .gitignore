@@ -1,0 +1,7 @@
+node_modules/
+*.tgz
+__pycache__/
+.env*
+recipients.json
+worlds/
+assets/
